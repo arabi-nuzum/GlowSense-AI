@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlowSense AI — Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small custom polish */
+    .glass { background: rgba(255,255,255,0.08); backdrop-filter: blur(6px); }
+    .btn-glow { transition: all .25s ease; }
+    .btn-glow:hover { transform: translateY(-4px) scale(1.02); box-shadow: 0 10px 30px rgba(99,102,241,0.18); }
+    /* nice card entrance */
+    .fade-in { animation: fadeInUp .6s ease both; }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-amber-50 to-white text-slate-800">
+
+  <!-- NAV -->
+  <header class="fixed w-full z-40 top-0 left-0 bg-white/10 backdrop-blur-md shadow-sm">
+    <div class="max-w-6xl mx-auto px-4">
+      <nav class="flex items-center justify-between py-3">
+        <div class="flex items-center gap-4">
+          <!-- logo -->
+          <img src="C:\Users\USER\Downloads\Black and Gold Elegant Modern Initial Name Logo.png" alt="Glowsense AI Logo" class="h-14 w-14 object-contain" />
+          <div class="flex flex-col -ml-1">
+            <span class="text-2xl font-bold text-slate-900">Glowsense AI</span>
+            <span class="text-sm text-slate-600">Your personal AI-powered skin advisor</span>
+          </div>
+        </div>
+
+        <div class="hidden md:flex items-center gap-4">
+          <a href="#home" class="text-sm hover:text-indigo-600">Home</a>
+          <a href="#about" class="text-sm hover:text-indigo-600">About</a>
+          <a href="#projects" class="text-sm hover:text-indigo-600">Projects</a>
+          <a href="#skills" class="text-sm hover:text-indigo-600">Skills</a>
+          <a href="#team" class="text-sm hover:text-indigo-600">Team</a>
+          <a href="#services" class="text-sm hover:text-indigo-600">Services</a>
+          <a href="#features" class="text-sm hover:text-indigo-600">Features</a>
+          <a href="#contact" class="text-sm hover:text-indigo-600">Contact</a>
+        </div>
+
+        <div class="md:hidden">
+          <button id="navToggle" class="p-2 rounded-md bg-white/70 glass shadow">
+            ☰
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- mobile nav -->
+    <div id="mobileNav" class="hidden bg-white/60 backdrop-blur-md border-t border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-2">
+        <a href="#home" class="py-2">Home</a>
+        <a href="#about" class="py-2">About</a>
+        <a href="#projects" class="py-2">Projects</a>
+        <a href="#skills" class="py-2">Skills</a>
+        <a href="#team" class="py-2">Team</a>
+        <a href="#services" class="py-2">Services</a>
+        <a href="#features" class="py-2">Features</a>
+        <a href="#contact" class="py-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28">
+    <!-- HERO / BANNER -->
+    <section id="home" class="relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div class="py-12">
+            <div class="rounded-2xl p-6 glass shadow-lg">
+              <h1 class="text-4xl md:text-5xl font-extrabold leading-tight text-slate-900">
+                GlowSense AI
+              </h1>
+              <p class="mt-2 text-amber-700 font-medium">Welcome to GlowSense AI</p>
+              <p class="mt-4 text-slate-700 text-lg">Your personal AI-powered skin advisor — real-time face scan, personalized routines, privacy-first design.</p>
+
+              <div class="mt-6 flex gap-3">
+                <a href="#projects" class="btn-glow inline-block px-5 py-3 rounded-lg bg-gradient-to-r from-pink-500 to-yellow-400 text-white font-semibold shadow-lg">View Demo</a>
+                <a href="#contact" class="inline-block px-5 py-3 rounded-lg border border-slate-200">Contact Us</a>
+              </div>
+
+              <div class="mt-6 text-sm text-slate-500">
+                <strong>Demo email:</strong> <a href="mailto:hello@glowsense.ai" class="text-slate-700">hello@glowsense.ai</a>
+                &nbsp;•&nbsp;
+                <a href="#" class="text-slate-700">APK / Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Banner / mockup -->
+          <div class="py-12">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+              <div class="absolute inset-0 bg-gradient-to-br from-indigo-500 via-pink-500 to-yellow-400 opacity-90 -z-10"></div>
+              <div class="p-6">
+                <img src= "C:\Users\USER\Downloads\ab.jpg" alt="banner" class="w-full rounded-xl object-cover h-64 md:h-80">
+                <div class="mt-4 bg-white/30 p-4 rounded-xl glass text-white">
+                  <h3 class="text-xl font-semibold">GlowSense — Smart Skincare Advisor</h3>
+                  <p class="mt-1 text-sm">Face scan · Personalized routines · Local privacy</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="mt-12">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div class="fade-in">
+            <h2 class="text-3xl font-bold">About GlowSense AI</h2>
+            <p class="mt-3 text-slate-700">GlowSense AI is a product ideated and led by Arabi (Founder & CEO). We build accessible AI tools that help people understand their skin and follow healthy routines. Our goal is privacy-first, multilingual experiences with lightweight, on-device models where possible.</p>
+            <ul class="mt-4 space-y-2 text-slate-600">
+              <li>• Real-time camera scan & upload photo support</li>
+              <li>• Personalized recommendations based on detected skin type</li>
+              <li>• Multi-language UI, privacy by design</li>
+            </ul>
+            <div class="mt-6">
+              <a href="#projects" class="px-4 py-2 rounded-lg bg-indigo-600 text-white">See Project Demo</a>
+            </div>
+          </div>
+
+          <div class="fade-in">
+            <div class="bg-white rounded-2xl p-6 shadow">
+              <h3 class="text-lg font-semibold">Quick Facts</h3>
+              <div class="mt-4 grid grid-cols-2 gap-3">
+                <div class="p-3 border rounded">
+                  <div class="text-sm text-slate-500">Role</div>
+                  <div class="font-medium">Arabi — Founder & CEO</div>
+                </div>
+                <div class="p-3 border rounded">
+                  <div class="text-sm text-slate-500">Tech</div>
+                  <div class="font-medium">TF.js · face-api.js · Tailwind</div>
+                </div>
+                <div class="p-3 border rounded">
+                  <div class="text-sm text-slate-500">Target</div>
+                  <div class="font-medium">Mobile & Web</div>
+                </div>
+                <div class="p-3 border rounded">
+                  <div class="text-sm text-slate-500">Demo</div>
+                  <div class="font-medium">APK & Web Prototype</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="mt-12">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center">Projects</h2>
+        <p class="text-center text-slate-600 mt-2">Selected projects and live demos</p>
+
+        <div class="mt-8 grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+          <!-- GlowSense card -->
+          <div class="bg-white rounded-2xl p-5 shadow-md hover:shadow-xl transition fade-in">
+            <img class="rounded-lg object-cover h-40 w-full" src="C:\Users\USER\Downloads\ai.jpg" alt="glowsense">
+            <h3 class="mt-4 font-semibold text-lg">GlowSense AI</h3>
+            <p class="mt-2 text-slate-600 text-sm">AI-powered skin advisor — face scan, quiz fallback, multilingual UI and privacy-focused design.</p>
+
+            <div class="mt-4 flex gap-2">
+              <button onclick="openDemo()" class="btn-glow px-4 py-2 rounded-lg bg-gradient-to-r from-pink-500 to-yellow-400 text-white">Open Demo</button>
+              <a href="#" class="px-4 py-2 rounded-lg border">Source</a>
+            </div>
+
+            <div class="mt-4 text-sm text-slate-500">
+              <div><strong>Demo email:</strong> hello@glowsense.ai</div>
+              <div class="mt-1"><strong>Social:</strong> <a href="#" class="text-slate-700">GitHub</a> • <a href="#" class="text-slate-700">LinkedIn</a></div>
+            </div>
+          </div>
+
+          <!-- placeholder projects -->
+          <div class="bg-white rounded-2xl p-5 shadow-md fade-in">
+            <h3 class="font-semibold">Smart Shopper AI (idea)</h3>
+            <p class="text-gray-300 text-sm mt-2 italic">Build up soon...</p>
+                <img src="C:\Users\USER\Downloads\sm.jpg" alt="Smart Shopper Demo" class="rounded-xl shadow-lg mt-3" />
+            <p class="text-slate-600 mt-2 text-sm">Personalized shopping assistant idea — not yet public.</p>
+            <div class="mt-4">
+              <a href="#" class="px-4 py-2 rounded-lg border">Details</a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-md fade-in">
+            <h3 class="font-semibold">SafeWalk AI (concept)</h3>
+            <p class="text-gray-300 text-sm mt-2 italic">Build up soon...</p>
+                <img src="C:\Users\USER\Downloads\safe.jpg" alt="Smart Shopper Demo" class="rounded-xl shadow-lg mt-3" />
+            <p class="text-slate-600 mt-2 text-sm">Community safety app concept with location-based alerts.</p>
+            <div class="mt-4">
+              <a href="#" class="px-4 py-2 rounded-lg border">Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="mt-12">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center">Skills</h2>
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="p-4 bg-white rounded-xl shadow text-center">
+            <div class="font-semibold">Frontend</div>
+            <div class="text-sm text-slate-600 mt-1">HTML · CSS · JS · Tailwind · React</div>
+          </div>
+          <div class="p-4 bg-white rounded-xl shadow text-center">
+            <div class="font-semibold">Backend</div>
+            <div class="text-sm text-slate-600 mt-1">Node · Java · Firebase · APIs</div>
+          </div>
+          <div class="p-4 bg-white rounded-xl shadow text-center">
+            <div class="font-semibold">AI / ML</div>
+            <div class="text-sm text-slate-600 mt-1">TensorFlow.js · Python · Transfer Learning</div>
+          </div>
+          <div class="p-4 bg-white rounded-xl shadow text-center">
+            <div class="font-semibold">Design</div>
+            <div class="text-sm text-slate-600 mt-1">Figma · Prototyping · Motion</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="mt-12">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center">Our Team</h2>
+        <p class="text-center text-slate-600 mt-2">Small but mighty — product & tech</p>
+
+        <div class="mt-8 grid gap-6 grid-cols-1 md:grid-cols-3">
+          <!-- Arabi -->
+          <div class="bg-white rounded-2xl shadow p-6 text-center fade-in">
+            <img src= "C:\Users\USER\Downloads\ceo.jpg"alt="Arabi" class="w-28 h-28 rounded-full mx-auto object-cover mb-3">
+            <h3 class="font-semibold">Arabi</h3>
+            <p class="text-sm text-slate-500 mb-2">Founder & CEO</p>
+            <p class="text-sm text-slate-700">Visionary leader & full-stack innovator driving GlowSense AI from concept to launch. Oversees app development, website deployment, APK setup, and Play Store publishing. Expert in AI-powered skin detection, UX strategy, and end-to-end product delivery. Ensures seamless user experience while leading team toward innovative, privacy-first solutions..</p>
+            <div class="mt-4 flex flex-wrap justify-center gap-2">
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">Product</span>
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">Frontend</span>
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">AI</span>
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">APK Setup</span>
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">Play store</span>
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">full-stack</span>
+            </div>
+            <ul class="mt-4 text-left text-sm text-slate-600 space-y-1">
+              <li>• idea & product vision</li>
+              <li>• Demo & investor outreach</li>
+              <il>• full-stack Leader</il>
+
+            </ul>
+          </div>
+
+          <!-- Sakib -->
+          <div class="bg-white rounded-2xl shadow p-6 text-center fade-in">
+            <img src= "C:\Users\USER\Downloads\ct.jpg" alt="Sakib" class="w-28 h-28 rounded-full mx-auto object-cover mb-3">
+            <h3 class="font-semibold">Sakib Reza</h3>
+            <p class="text-sm text-slate-500 mb-2">CTO & Security Lead</p>
+            <p class="text-sm text-slate-700"> Handles App security, backend architecture & full app modifications including updates and release managment.</p>
+            <div class="mt-4 flex flex-wrap justify-center gap-2">
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">Backend</span>
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">Security</span>
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">DevOps</span>
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">App updates</span>
+              
+            </div>
+            <ul class="mt-4 text-left text-sm text-slate-600 space-y-1">
+              <li>• Secure app architecture</li>
+              <li>• Server & deployment</li>
+              <il>• Full app modification & update releases </il>
+            </ul>
+          </div>
+
+          <!-- Mir Sabbir -->
+          <div class="bg-white rounded-2xl shadow p-6 text-center fade-in">
+            <img src= "C:\Users\USER\Downloads\lead.jpg" alt="Sabbir" class="w-28 h-28 rounded-full mx-auto object-cover mb-3">
+            <h3 class="font-semibold">Mir Sabbir</h3>
+            <p class="text-sm text-slate-500 mb-2">Lead UI/UX Designer & AI Advisor</p>
+            <p class="text-sm text-slate-700">Designs user-friendly interfaces, brand visuals, and provdes advisory on AI model integration and dataset utilization.</p>
+            <div class="mt-4 flex flex-wrap justify-center gap-2">
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">UI/UX</span>
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">Figma</span>
+              <span class="px-3 py-1 text-xs bg-amber-100 rounded-full">Brand</span>
+              <span class ="px-3 py-1 text-xs bg-amber-100 rounded-full">AI Advisor</span>
+            </div>
+            <ul class="mt-4 text-left text-sm text-slate-600 space-y-1">
+              <li>• App UI & prototyping</li>
+              <li>• Motion & branding</li>
+              <li>• Advisory on AI model (modal.json) & dataset usage</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR SERVICE MODERN CARD STYLE WITH ANIMATION -->
+<section id="services" class="mt-12">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-8">Our Service</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="service-card group p-6 rounded-2xl bg-white shadow-lg transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl hover:scale-105">
+        <div class="icon-wrapper text-indigo-600 mb-3 text-5xl flex justify-center transition-transform duration-500 group-hover:scale-125 group-hover:text-indigo-800">
+          <i class="fa-solid fa-face-smile"></i>
+        </div>
+        <h4 class="font-semibold text-center text-indigo-700 transition-colors duration-500 group-hover:text-indigo-900">AI Skin Analysis</h4>
+        <p class="mt-2 text-slate-700 text-sm text-center">On-device or TF.js based analysis to keep user data private and fast.</p>
+      </div>
+
+      <div class="service-card group p-6 rounded-2xl bg-white shadow-lg transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl hover:scale-105">
+        <div class="icon-wrapper text-green-600 mb-3 text-5xl flex justify-center transition-transform duration-500 group-hover:scale-125 group-hover:text-green-800">
+          <i class="fa-solid fa-calendar-check"></i>
+        </div>
+        <h4 class="font-semibold text-center text-green-700 transition-colors duration-500 group-hover:text-green-900">Personalized Routines</h4>
+        <p class="mt-2 text-slate-700 text-sm text-center">Tailored skincare steps based on detected skin type & conditions.</p>
+      </div>
+
+      <div class="service-card group p-6 rounded-2xl bg-white shadow-lg transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl hover:scale-105">
+        <div class="icon-wrapper text-pink-600 mb-3 text-5xl flex justify-center transition-transform duration-500 group-hover:scale-125 group-hover:text-pink-800">
+          <i class="fa-solid fa-language"></i>
+        </div>
+        <h4 class="font-semibold text-center text-pink-700 transition-colors duration-500 group-hover:text-pink-900">Multilingual Guidance</h4>
+        <p class="mt-2 text-slate-700 text-sm text-center">UI and recommendations available in multiple languages.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES MODERN CARD STYLE WITH ANIMATION -->
+<section id="features" class="mt-12">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-8">Features</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="service-card group p-6 rounded-2xl bg-white shadow-lg transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl hover:scale-105">
+        <div class="icon-wrapper text-indigo-500 mb-3 text-5xl flex justify-center transition-transform duration-500 group-hover:scale-125 group-hover:text-indigo-800">
+          <i class="fa-solid fa-camera"></i>
+        </div>
+        <h4 class="font-semibold text-indigo-700 text-center transition-colors duration-500 group-hover:text-indigo-900">Face Scan</h4>
+        <p class="mt-2 text-slate-700 text-sm text-center">Real-time detection with face-api.js & prediction via TF.js.</p>
+      </div>
+
+      <div class="service-card group p-6 rounded-2xl bg-white shadow-lg transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl hover:scale-105">
+        <div class="icon-wrapper text-green-500 mb-3 text-5xl flex justify-center transition-transform duration-500 group-hover:scale-125 group-hover:text-green-800">
+          <i class="fa-solid fa-question"></i>
+        </div>
+        <h4 class="font-semibold text-green-700 text-center transition-colors duration-500 group-hover:text-green-900">Quiz Fallback</h4>
+        <p class="mt-2 text-slate-700 text-sm text-center">If camera unavailable, detailed quiz determines skin profile.</p>
+      </div>
+
+      <div class="service-card group p-6 rounded-2xl bg-white shadow-lg transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl hover:scale-105">
+        <div class="icon-wrapper text-pink-500 mb-3 text-5xl flex justify-center transition-transform duration-500 group-hover:scale-125 group-hover:text-pink-800">
+          <i class="fa-solid fa-lock"></i>
+        </div>
+        <h4 class="font-semibold text-pink-700 text-center transition-colors duration-500 group-hover:text-pink-900">Local Privacy</h4>
+        <p class="mt-2 text-slate-700 text-sm text-center">Results saved locally unless user opts to sync with cloud.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY MODERN CARD STYLE WITH ANIMATION -->
+<section id="security" class="mt-12 mb-12">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-8">Security</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="service-card group p-6 rounded-2xl bg-white shadow-lg transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl hover:scale-105">
+        <div class="icon-wrapper text-blue-500 mb-3 text-5xl flex justify-center transition-transform duration-500 group-hover:scale-125 group-hover:text-blue-700">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <h4 class="font-semibold text-blue-700 text-center transition-colors duration-500 group-hover:text-blue-900">Data Protection</h4>
+        <p class="mt-2 text-slate-700 text-sm text-center">User data encryption & minimum storage policy.</p>
+      </div>
+
+      <div class="service-card group p-6 rounded-2xl bg-white shadow-lg transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl hover:scale-105">
+        <div class="icon-wrapper text-green-500 mb-3 text-5xl flex justify-center transition-transform duration-500 group-hover:scale-125 group-hover:text-green-700">
+          <i class="fa-solid fa-server"></i>
+        </div>
+        <h4 class="font-semibold text-green-700 text-center transition-colors duration-500 group-hover:text-green-900">Secure Backend</h4>
+        <p class="mt-2 text-slate-700 text-sm text-center">Auth, access control & regular vulnerability tests.</p>
+      </div>
+
+      <div class="service-card group p-6 rounded-2xl bg-white shadow-lg transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl hover:scale-105">
+        <div class="icon-wrapper text-pink-500 mb-3 text-5xl flex justify-center transition-transform duration-500 group-hover:scale-125 group-hover:text-pink-700">
+          <i class="fa-solid fa-sync"></i>
+        </div>
+        <h4 class="font-semibold text-pink-700 text-center transition-colors duration-500 group-hover:text-pink-900">Updates</h4>
+        <p class="mt-2 text-slate-700 text-sm text-center">Continuous monitoring and security patching by CTO (Sakib).</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="mt-12 mb-16">
+      <div class="max-w-3xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center">Contact</h2>
+        <p class="text-center text-slate-600 mt-2">Reach out for demo, collaboration or feedback</p>
+
+        <div class="mt-6 bg-white rounded-2xl p-6 shadow">
+          <form id="contactForm" class="grid gap-3">
+            <input id="name" type="text" placeholder="Your name" class="p-3 border rounded" required>
+            <input id="email" type="email" placeholder="Your email" class="p-3 border rounded" required>
+            <textarea id="message" rows="4" placeholder="Message" class="p-3 border rounded" required></textarea>
+            <div class="flex gap-3">
+              <button type="submit" class="px-4 py-2 bg-indigo-600 text-white rounded-lg">Send Message</button>
+              <button type="button" id="downloadDemo" class="px-4 py-2 border rounded-lg">Download Demo</button>
+            </div>
+          </form>
+
+          <div id="formMsg" class="mt-3 text-sm text-slate-600"></div>
+        </div>
+
+        <div class="mt-6 text-center text-slate-600">
+          <div>Email: <a href="mailto:hello@glowsense.ai" class="text-slate-700">hello@glowsense.ai</a></div>
+          <div class="mt-2">Social: <a href="#" class="text-slate-700">GitHub</a> • <a href="#" class="text-slate-700">LinkedIn</a></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-8 bg-slate-50 border-t">
+      <div class="max-w-6xl mx-auto px-6 text-center text-sm text-slate-600">
+        © <span id="year"></span> GlowSense AI — Built & Designed by Arabi
+      </div>
+    </footer>
+  </main>
+
+  <!-- DEMO MODAL -->
+  <div id="demoModal" class="fixed inset-0 hidden items-center justify-center z-50">
+    <div class="absolute inset-0 bg-black/40"></div>
+    <div class="relative bg-white rounded-2xl max-w-2xl w-full mx-4 p-6 shadow-2xl z-10">
+      <div class="flex justify-between items-start">
+        <h3 class="text-xl font-semibold">GlowSense AI — Demo</h3>
+        <button id="closeDemo" class="text-slate-500">✕</button>
+      </div>
+
+      <div class="mt-4 grid md:grid-cols-2 gap-4">
+        <div>
+          <p class="text-slate-700">Live demo of the app UI, features overview and APK download link (if available).</p>
+          <ul class="mt-3 text-sm text-slate-600 space-y-1">
+            <li>• Real-time face scan (TF.js)</li>
+            <li>• Quiz fallback</li>
+            <li>• Multi-language support</li>
+            <li>• Privacy-focused local storage</li>
+          </ul>
+          <div class="mt-4">
+            <a href="#" class="px-4 py-2 rounded-lg bg-pink-500 text-white">Open Web Demo</a>
+            <a href="#" id="apkLink" class="px-4 py-2 rounded-lg border ml-2">Download APK</a>
+          </div>
+        </div>
+        <div>
+          <img src="C:\Users\USER\Downloads\aib.jpg" alt="demo" class="rounded-lg object-cover h-40 w-full">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script>
+    // small interactivity
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const mobileNav = document.getElementById('mobileNav');
+    navToggle?.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+
+    // demo modal
+    function openDemo(){ document.getElementById('demoModal').classList.remove('hidden'); document.getElementById('demoModal').classList.add('flex'); }
+    function closeDemo(){ document.getElementById('demoModal').classList.add('hidden'); document.getElementById('demoModal').classList.remove('flex'); }
+    document.getElementById('closeDemo').addEventListener('click', closeDemo);
+    // click outside to close
+    document.getElementById('demoModal').addEventListener('click', (e)=>{
+      if(e.target.id === 'demoModal') closeDemo();
+    });
+
+    // contact form (mock)
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('formMsg').textContent = 'Thanks — message received! We will reply to your email soon.';
+      e.target.reset();
+    });
+
+    // download demo mock
+    document.getElementById('downloadDemo').addEventListener('click', () => {
+      alert('Demo will be available here soon. Use the APK link in the demo modal.');
+      openDemo();
+    });
+
+    // smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const href = a.getAttribute('href');
+        if(href === '#' || href === '') return;
+        const el = document.querySelector(href);
+        if(el){
+          e.preventDefault();
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // small fade-in reveal on scroll
+    const faders = document.querySelectorAll('.fade-in');
+    const obs = new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting) entry.target.classList.add('opacity-100');
+      });
+    }, { threshold: 0.2 });
+    faders.forEach(f => { f.classList.add('opacity-0'); obs.observe(f); });
+
+    // ensure we open demo when clicking "Open Demo" button in project card
+    // already wired via onclick openDemo()
+  </script>
+</body>
+</html>
